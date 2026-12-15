@@ -1,0 +1,22 @@
+==========================================
+             👟 PSTORE 👟
+        OFFICIAL FOOTWEAR STORE
+    Jl. Merdeka Raya No. 88, Indonesia
+==========================================
+No. Struk : INV-20261215105700
+Waktu     : 15/12/2026 10:57:00
+Kasir     : ADMIN
+Metode    : QRIS
+------------------------------------------
+Adidas Samba OG Black (Sz 41)
+  1 x Rp 1.850.000 = Rp 1.850.000
+------------------------------------------
+SUBTOTAL      : Rp 1.850.000
+DISKON        : Rp 0
+TOTAL BAYAR   : Rp 1.850.000
+BAYAR (QRIS)  : Rp 1.850.000
+KEMBALIAN     : Rp 0
+==========================================
+   Terima Kasih Telah Berbelanja di
+              PSTORE!
+==========================================
