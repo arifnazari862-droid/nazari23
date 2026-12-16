@@ -1,0 +1,225 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "admin123",
+      "full_name": "Dr. Hendra Wijaya (Admin Klinik)",
+      "role": "admin",
+      "phone": "0812-0000-1111"
+    },
+    {
+      "username": "pasien",
+      "password": "pasien123",
+      "full_name": "Siti Rahmawati",
+      "role": "user",
+      "phone": "0813-5555-7777"
+    },
+    {
+      "username": "arif",
+      "password": "arif23",
+      "full_name": "arif",
+      "role": "user",
+      "phone": "1234567890"
+    }
+  ],
+  "doctors": [
+    {
+      "doc_id": "DOC-01",
+      "name": "dr. Aditya Pratama, Sp.PD",
+      "specialty": "Penyakit Dalam",
+      "schedule": "Senin - Jumat (08:00 - 14:00)",
+      "room": "Poli 01",
+      "available": true
+    },
+    {
+      "doc_id": "DOC-02",
+      "name": "dr. Maya Kusuma, Sp.A",
+      "specialty": "Kesehatan Anak",
+      "schedule": "Senin - Sabtu (10:00 - 16:00)",
+      "room": "Poli 02",
+      "available": true
+    },
+    {
+      "doc_id": "DOC-03",
+      "name": "dr. Bagas Nugroho, Sp.JP",
+      "specialty": "Jantung & Pembuluh Darah",
+      "schedule": "Selasa & Kamis (13:00 - 18:00)",
+      "room": "Poli 03",
+      "available": true
+    },
+    {
+      "doc_id": "DOC-04",
+      "name": "drg. Nadia Paramita",
+      "specialty": "Kesehatan Gigi & Mulut",
+      "schedule": "Rabu - Sabtu (09:00 - 15:00)",
+      "room": "Poli Gigi",
+      "available": true
+    }
+  ],
+  "medicines": [
+    {
+      "med_id": "MED-01",
+      "name": "Paracetamol 500mg",
+      "category": "Analgesik & Antipiretik",
+      "price": 15000,
+      "stock": 84,
+      "description": "Meredakan demam dan nyeri ringan hingga sedang.",
+      "image_path": "assets_obat\\med-01.png",
+      "accent_color": "#0D9488",
+      "form_type": "blister"
+    },
+    {
+      "med_id": "MED-02",
+      "name": "Amoxicillin 500mg",
+      "category": "Antibiotik",
+      "price": 28000,
+      "stock": 47,
+      "description": "Antibiotik spektrum luas sesuai anjuran dokter.",
+      "image_path": "assets_obat\\med-02.png",
+      "accent_color": "#0284C7",
+      "form_type": "capsule"
+    },
+    {
+      "med_id": "MED-03",
+      "name": "Cetirizine 10mg",
+      "category": "Antihistamin / Alergi",
+      "price": 22000,
+      "stock": 55,
+      "description": "Mengatasi bersin, pilek, dan gatal akibat alergi.",
+      "image_path": "assets_obat\\med-03.png",
+      "accent_color": "#0EA5E9",
+      "form_type": "blister"
+    },
+    {
+      "med_id": "MED-04",
+      "name": "Omeprazole 20mg",
+      "category": "Saluran Cerna",
+      "price": 32000,
+      "stock": 40,
+      "description": "Mengurangi produksi asam lambung berlebih dan maag.",
+      "image_path": "assets_obat\\med-04.png",
+      "accent_color": "#14B8A6",
+      "form_type": "capsule"
+    },
+    {
+      "med_id": "MED-05",
+      "name": "Vitamin C 1000mg",
+      "category": "Suplemen & Imunitas",
+      "price": 35000,
+      "stock": 95,
+      "description": "Membantu menjaga daya tahan tubuh harian.",
+      "image_path": "assets_obat\\med-05.png",
+      "accent_color": "#06B6D4",
+      "form_type": "supplement"
+    },
+    {
+      "med_id": "MED-06",
+      "name": "Amlodipine 5mg",
+      "category": "Kardiovaskular",
+      "price": 26000,
+      "stock": 45,
+      "description": "Membantu mengontrol tekanan darah tinggi.",
+      "image_path": "assets_obat\\med-06.png",
+      "accent_color": "#0F766E",
+      "form_type": "bottle"
+    }
+  ],
+  "consultations": [
+    {
+      "consult_id": "CNS-C82B4F",
+      "patient_username": "admin",
+      "patient_name": "Dr. Hendra Wijaya (Admin Klinik)",
+      "doctor_name": "dr. Bagas Nugroho, Sp.JP",
+      "complaint": "sakit pinggang",
+      "response": "Menunggu tanggapan dokter...",
+      "status": "Menunggu",
+      "created_at": "2026-12-15 10:46"
+    },
+    {
+      "consult_id": "CNS-E9A362",
+      "patient_username": "admin",
+      "patient_name": "Dr. Hendra Wijaya (Admin Klinik)",
+      "doctor_name": "dr. Aditya Pratama, Sp.PD",
+      "complaint": "pening kepala",
+      "response": "Menunggu tanggapan dokter...",
+      "status": "Menunggu",
+      "created_at": "2026-12-15 10:42"
+    },
+    {
+      "consult_id": "CNS-101",
+      "patient_username": "pasien",
+      "patient_name": "Siti Rahmawati",
+      "doctor_name": "dr. Aditya Pratama, Sp.PD",
+      "complaint": "Nyeri ulu hati dan perut terasa kembung sejak 2 hari terakhir.",
+      "response": "Disarankan makan teratur porsi kecil, hindari pedas/asam, dan konsumsi obat lambung sesuai petunjuk.",
+      "status": "Selesai",
+      "created_at": "2026-12-08 09:30"
+    }
+  ],
+  "checkups": [
+    {
+      "checkup_id": "CHK-201",
+      "patient_username": "pasien",
+      "patient_name": "Siti Rahmawati",
+      "package_name": "Medical Check-Up Dasar (Darah Rutin & Tensi)",
+      "doctor_name": "dr. Aditya Pratama, Sp.PD",
+      "checkup_date": "2026-12-15",
+      "checkup_time": "09:00",
+      "status": "Terjadwal",
+      "result_notes": "Menunggu pemeriksaan"
+    },
+    {
+      "checkup_id": "CHK-200",
+      "patient_username": "pasien",
+      "patient_name": "Siti Rahmawati",
+      "package_name": "Pemeriksaan Tekanan Darah & Gula Darah",
+      "doctor_name": "dr. Bagas Nugroho, Sp.JP",
+      "checkup_date": "2026-11-28",
+      "checkup_time": "13:30",
+      "status": "Selesai",
+      "result_notes": "TD 118/76 mmHg, Gula Darah Puasa 92 mg/dL (Normal)."
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "ORD-BB38C4",
+      "patient_username": "admin",
+      "patient_name": "Dr. Hendra Wijaya (Admin Klinik)",
+      "medicine_name": "Amoxicillin 500mg",
+      "quantity": 3,
+      "total_price": 84000,
+      "ordered_at": "2026-12-15 10:47",
+      "status": "Selesai"
+    },
+    {
+      "order_id": "ORD-1C82B6",
+      "patient_username": "admin",
+      "patient_name": "Dr. Hendra Wijaya (Admin Klinik)",
+      "medicine_name": "Cetirizine 10mg",
+      "quantity": 5,
+      "total_price": 110000,
+      "ordered_at": "2026-12-15 10:42",
+      "status": "Selesai"
+    },
+    {
+      "order_id": "ORD-9538C9",
+      "patient_username": "admin",
+      "patient_name": "Dr. Hendra Wijaya (Admin Klinik)",
+      "medicine_name": "Paracetamol 500mg",
+      "quantity": 1,
+      "total_price": 15000,
+      "ordered_at": "2026-12-15 10:41",
+      "status": "Selesai"
+    },
+    {
+      "order_id": "ORD-301",
+      "patient_username": "pasien",
+      "patient_name": "Siti Rahmawati",
+      "medicine_name": "Omeprazole 20mg",
+      "quantity": 1,
+      "total_price": 32000,
+      "ordered_at": "2026-12-08 10:05",
+      "status": "Selesai"
+    }
+  ]
+}
