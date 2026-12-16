@@ -1,0 +1,101 @@
+{
+  "produk": [
+    {
+      "id_produk": "GR-01",
+      "judul": "Petualangan Tintin: Tintin & Picaros",
+      "penulis_atau_brand": "Herge",
+      "kategori": "Buku Terlaris",
+      "harga_asli": 99000,
+      "diskon_persen": 25,
+      "badge": "Best Seller",
+      "stok": 18,
+      "warna_sampul": "#1D4ED8",
+      "deskripsi": "Komik klasik petualangan Tintin edisi Bahasa Indonesia terbitan Gramedia Pustaka Utama."
+    },
+    {
+      "id_produk": "GR-02",
+      "judul": "Petualangan Tintin: Di Tanah Sovyet",
+      "penulis_atau_brand": "Herge",
+      "kategori": "Buku Terlaris",
+      "harga_asli": 109000,
+      "diskon_persen": 25,
+      "badge": "Best Seller",
+      "stok": 12,
+      "warna_sampul": "#0369A1",
+      "deskripsi": "Kisah perjalanan pertama Tintin dan Milo dalam format komik full color."
+    },
+    {
+      "id_produk": "GR-03",
+      "judul": "As Good As Dead",
+      "penulis_atau_brand": "Holly Jackson",
+      "kategori": "Pre-Order",
+      "harga_asli": 145000,
+      "diskon_persen": 15,
+      "badge": "Pre-Order",
+      "stok": 25,
+      "warna_sampul": "#991B1B",
+      "deskripsi": "Penutup trilogi misteri Pip Fitz-Amobi. Edisi Pre-Order dengan pembatas buku eksklusif."
+    },
+    {
+      "id_produk": "GR-04",
+      "judul": "Autumn In Paris (Edisi Spesial 20 Tahun)",
+      "penulis_atau_brand": "Ilana Tan",
+      "kategori": "Pre-Order",
+      "harga_asli": 128000,
+      "diskon_persen": 10,
+      "badge": "Pre-Order",
+      "stok": 30,
+      "warna_sampul": "#B45309",
+      "deskripsi": "Novel romantis populer edisi perayaan 20 tahun dengan sampul ilustrasi baru."
+    },
+    {
+      "id_produk": "GR-05",
+      "judul": "Eversac Backpack Junio Omega Navy",
+      "penulis_atau_brand": "Eversac",
+      "kategori": "Stationery & Bags",
+      "harga_asli": 429000,
+      "diskon_persen": 60,
+      "badge": "12.12 Sale",
+      "stok": 8,
+      "warna_sampul": "#1E293B",
+      "deskripsi": "Tas ransel harian tahan cipratan air dengan kompartemen laptop hingga 14 inci."
+    },
+    {
+      "id_produk": "GR-06",
+      "judul": "Color Pen Estudee Kurikku Blue 02",
+      "penulis_atau_brand": "Estudee",
+      "kategori": "Stationery & Bags",
+      "harga_asli": 8900,
+      "diskon_persen": 30,
+      "badge": "Promo",
+      "stok": 45,
+      "warna_sampul": "#0F766E",
+      "deskripsi": "Pulpen gel warna biru cerah dengan ujung presisi 0.5 mm untuk catatan harian."
+    },
+    {
+      "id_produk": "GR-07",
+      "judul": "Origami Faber Castell Washi Paper 16x16",
+      "penulis_atau_brand": "Faber-Castell",
+      "kategori": "Stationery & Bags",
+      "harga_asli": 23000,
+      "diskon_persen": 0,
+      "badge": "Baru",
+      "stok": 20,
+      "warna_sampul": "#6D28D9",
+      "deskripsi": "Kertas lipat motif Jepang ukuran 16x16 cm isi 50 lembar."
+    },
+    {
+      "id_produk": "GR-08",
+      "judul": "Panduan Praktis Analisis Sistem & UML (E-Book)",
+      "penulis_atau_brand": "Gramedia Digital",
+      "kategori": "E-book",
+      "harga_asli": 65000,
+      "diskon_persen": 20,
+      "badge": "E-Book",
+      "stok": 99,
+      "warna_sampul": "#047857",
+      "deskripsi": "Buku digital referensi perancangan sistem informasi, Use Case, Activity, dan HIPO."
+    }
+  ],
+  "riwayat": []
+}

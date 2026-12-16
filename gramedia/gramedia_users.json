@@ -1,0 +1,14 @@
+{
+  "demo@gramedia.com": {
+    "name": "Demo User",
+    "pw": "c4a98068aa687051$e23f064df45b6081d8212f64de042486a4f9e03254c9814f1189ad7601165a9b"
+  },
+  "arifnazari@gmail.com": {
+    "name": "arif",
+    "pw": "80d92ea2ae802ea7$38fcbc0951ff747326d6df74b5b5dbe5f3384e1cab3dea269cdc079683e8159f"
+  },
+  "admin@gmail.com": {
+    "name": "admin",
+    "pw": "ead189fc23c127d4$dbd5a984866561d907d99b75da743d0c94560248a902e12d5d7967bdd68a50af"
+  }
+}
